@@ -1,0 +1,208 @@
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("fonts/atkinson-hyperlegible-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  src: url("fonts/atkinson-hyperlegible-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --ink: #141414;
+  --paper: #f3efe4;
+  --card: #fffdf8;
+  --navy: #0c2340;
+  --navy-hover: #163864;
+  --cream: #fffdf8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Atkinson Hyperlegible", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+}
+
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  transform: translateY(-200%);
+  background: var(--cream);
+  color: var(--ink);
+  padding: 0.5rem 0.75rem;
+  font-weight: 700;
+  z-index: 2;
+}
+
+.skip:focus {
+  transform: none;
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.band {
+  background: var(--navy);
+  color: var(--cream);
+}
+
+.wrap {
+  width: min(42.5rem, 100%);
+  margin-inline: auto;
+  padding: 1.75rem 1.25rem;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+h1 {
+  font-size: clamp(1.8rem, 1.15rem + 2.2vw, 2.4rem);
+  line-height: 1.25;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+h2 {
+  font-size: 1.7rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-top: 2rem;
+}
+
+h3 {
+  font-size: 1.4rem;
+  line-height: 1.35;
+  font-weight: 700;
+}
+
+header p {
+  margin-top: 1rem;
+}
+
+.rules {
+  font-weight: 700;
+  margin-top: 1.15rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--cream);
+}
+
+.checked {
+  font-size: 1.25rem;
+}
+
+.stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.card {
+  background: var(--card);
+  color: var(--ink);
+  border: 2px solid var(--navy);
+  border-radius: 10px;
+  padding: 1.25rem 1.2rem 1.2rem;
+}
+
+.kind {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 0.35rem;
+}
+
+.card h3 {
+  margin-bottom: 0.55rem;
+}
+
+.meta {
+  margin-bottom: 0.9rem;
+}
+
+.price {
+  font-size: 2rem;
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+.price-label {
+  display: block;
+  font-size: 1.15rem;
+  line-height: 1.3;
+  font-weight: 700;
+  margin-bottom: 0.15rem;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  margin-top: 1.1rem;
+  padding: 0.95rem 1rem;
+  background: var(--navy);
+  color: var(--cream);
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  border: 3px solid var(--navy);
+  border-radius: 8px;
+}
+
+.button:hover {
+  background: var(--navy-hover);
+  border-color: var(--navy-hover);
+}
+
+.button:focus-visible,
+footer a:focus-visible,
+.skip:focus {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+footer a:focus-visible {
+  outline-color: var(--cream);
+}
+
+footer p + p {
+  margin-top: 1rem;
+}
+
+footer a {
+  color: var(--cream);
+  font-weight: 700;
+  text-underline-offset: 0.18em;
+}
+
+section > p {
+  margin-top: 0.6rem;
+}
