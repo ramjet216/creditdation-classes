@@ -495,6 +495,23 @@
     .howworks p { margin-top: 0.8rem; }
     @media (max-width: 900px) { .catalog { grid-template-columns: 1fr; } .price-grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 520px) { .price-grid { grid-template-columns: 1fr; } }
+  
+    /* Why train here (Dec 20, 2026) */
+    .why-train {
+      margin: 0 0 1.4rem;
+      background: var(--white);
+      border: 1px solid var(--slate-line);
+      border-left: 5px solid var(--amber);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.4rem 1.4rem;
+      box-shadow: var(--shadow);
+    }
+    .section-alt .why-train { background: var(--paper); }
+    .why-train h2 { font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.7rem); }
+    .why-train p { margin-top: 0.7rem; }
+    @media (max-width: 640px) {
+      .why-train { padding: 1.15rem 1.15rem 1.25rem; }
+    }
   </style>
 <!-- Updated Dec 19, 2026 23:00 EST: six-series catalog, $45/$35/$195 pricing, positioning lines, About/TRIZ 1 nav, exam/refund/tracking details. Backup of prior version in /workspace/pdh-marketing/site8-build/backup/. -->
 </head>
@@ -706,6 +723,11 @@
           <h2 id="classes-title">Creditdation classes for Ohio engineers</h2>
           <p class="contrast">Classes built on real cases and new methods, not recycled code summaries.</p>
           <p>Designed to extend your knowledge, not bore PEs. Pick from six series: Engineering Innovation, Engineering Automation, Civil Testing and Inspection, Engineering Business, Forensic Engineering, and Engineering Ethics. Each class is 1.00 PDH.</p>
+        </div>
+
+        <div class="why-train" id="why-train">
+          <h2 id="why-train-title">Why train here?</h2>
+          <p>Most continuing education repeats what you already know just to check a renewal box. We built Creditdation around the opposite idea: look at what typical PDH courses leave out, and make those exact areas the whole point of the class. Every hour focuses on real engineering cases, practical methods, and tools you can put to work on Monday, taught by a working P.E., not recycled from a code summary. Our goal is to give you independence: you keep your license current, come away sharper at your job, and build the skills to stand on your own.</p>
         </div>
 
         <div class="catalog">
