@@ -591,6 +591,23 @@
     .positioning-note { margin-top: 1.2rem; border-left: 4px solid var(--amber); padding-left: 1rem; }
     .ethics-note { margin-top: 0.6rem; }
     .topnav a[aria-current="page"] { border-bottom-color: var(--amber); }
+  
+    /* Why train here (Dec 20, 2026) */
+    .why-train {
+      margin: 0 0 1.4rem;
+      background: var(--white);
+      border: 1px solid var(--slate-line);
+      border-left: 5px solid var(--amber);
+      border-radius: var(--radius);
+      padding: 1.3rem 1.4rem 1.4rem;
+      box-shadow: var(--shadow);
+    }
+    .section-alt .why-train { background: var(--paper); }
+    .why-train h2 { font-size: clamp(1.35rem, 1.15rem + 0.7vw, 1.7rem); }
+    .why-train p { margin-top: 0.7rem; }
+    @media (max-width: 640px) {
+      .why-train { padding: 1.15rem 1.15rem 1.25rem; }
+    }
   </style>
 </head>
 <body>
@@ -782,6 +799,11 @@
           <span class="kicker">Price and enrollment</span>
           <h2 id="price-title">TRIZ 1 price and the 5-class TRIZ bundle</h2>
         </div>
+        <div class="why-train" id="why-train">
+          <h2 id="why-train-title">Why train here?</h2>
+          <p>Most continuing education repeats what you already know just to check a renewal box. We built Creditdation around the opposite idea: look at what typical PDH courses leave out, and make those exact areas the whole point of the class. Every hour focuses on real engineering cases, practical methods, and tools you can put to work on Monday, taught by a working P.E., not recycled from a code summary. Our goal is to give you independence: you keep your license current, come away sharper at your job, and build the skills to stand on your own.</p>
+        </div>
+
         <div class="offer">
           <div class="offer-card highlight">
             <h3>TRIZ 1: Origins and Theory</h3>
